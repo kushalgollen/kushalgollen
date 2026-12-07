@@ -1,7 +1,6 @@
 # Hi, I'm Kushal Gollen
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=kushalgollen&color=blueviolet&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Status-B.Sc._Automation_Engineering_%40_UniPD-blue?style=flat-square" alt="UniPD" />
   <img src="https://img.shields.io/badge/Team-THRUST_Avionics-orange?style=flat-square" alt="THRUST" />
 </p>
