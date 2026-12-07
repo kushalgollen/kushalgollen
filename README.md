@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Team-THRUST_Avionics-orange?style=flat-square" alt="THRUST" />
 </p>
 
-I am an **Automation and Control Systems Engineering** student at the University of Padua. My background combines a 5-year technical electronics diploma with university-level engineering research interests in nonlinear & precision control systems, real-time control, and intelligent systems.
+I am an **Automation and Systems Engineering** student at the University of Padua. My background combines a 5-year technical electronics diploma with university-level engineering research interests in nonlinear & precision control systems, real-time control, and intelligent systems.
 
 ---
 
